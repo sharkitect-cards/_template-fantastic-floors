@@ -37,14 +37,14 @@ That's it. Four inputs (name, title, phone, email) produce all seven display tok
 - Website: `https://www.fantasticfloorsks.com`
 - Tagline: `We're All You Need`
 - Descriptor: `Olathe's Preferred Family-Owned Flooring and Remodeling Partner Since 2017`
-- Logo: `logo.svg` (512×512 square)
+- Logo: `logo.png` (512×512 square)
 
 If any of those change, update this template — the change propagates to every FF card spawned afterward.
 
 ## Files
 
 - `index.html` — card HTML with 8 person tokens
-- `logo.svg` — FF logo, 512×512 square (canonical company logo)
+- `logo.png` — FF logo, 512×512 square (canonical company logo)
 - `manifest.json` — PWA manifest with 2 person tokens (name, description); `short_name` is `"My Card"` per the owner-phone-perspective rule
 - `README.md` — this file
 
